@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-05T19:51:25.508308-03:00",
+  "generated_at": "2026-12-05T20:05:40.462953-03:00",
   "location": {
     "city": "Teresópolis",
     "state": "RJ",
@@ -66,7 +66,7 @@
           "official_at": "2026-11-29T21:35:11-03:00",
           "effective_at": "2026-11-29T21:35:11-03:00",
           "first_seen_at": "2026-11-29T21:36:12.259663-03:00",
-          "last_seen_at": "2026-12-05T19:51:25.507912-03:00",
+          "last_seen_at": "2026-12-05T20:05:40.462098-03:00",
           "historical": true
         },
         "cemaden_geological": {
@@ -76,7 +76,7 @@
           "official_at": "2026-12-04T09:22:36-03:00",
           "effective_at": "2026-12-04T09:22:36-03:00",
           "first_seen_at": "2026-12-04T09:36:45.170569-03:00",
-          "last_seen_at": "2026-12-05T19:51:25.507912-03:00",
+          "last_seen_at": "2026-12-05T20:05:40.462098-03:00",
           "historical": true
         }
       },
@@ -105,13 +105,13 @@
       "risk": "Sem atualização oficial recente",
       "level": null,
       "official_updated_at": "2026-12-04T09:22:36-03:00",
-      "age_hours": 34.5,
+      "age_hours": 34.7,
       "last_known_risk": "Moderado",
       "last_known_level": 3,
       "last_known_updated_at": "2026-12-04T09:22:36-03:00",
       "freshness_limit_hours": 24,
       "message": "Sem atualização oficial relevante nas últimas 24 h. Isso não significa ausência de risco.",
-      "collected_at": "2026-12-05T19:50:25.031187-03:00",
+      "collected_at": "2026-12-05T20:05:28.864407-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=1",
       "error": null
     },
@@ -122,13 +122,13 @@
       "risk": "Sem atualização oficial recente",
       "level": null,
       "official_updated_at": "2026-11-29T21:35:11-03:00",
-      "age_hours": 142.3,
+      "age_hours": 142.5,
       "last_known_risk": "Moderado",
       "last_known_level": 3,
       "last_known_updated_at": "2026-11-29T21:35:11-03:00",
       "freshness_limit_hours": 24,
       "message": "Sem atualização oficial relevante nas últimas 24 h. Isso não significa ausência de risco.",
-      "collected_at": "2026-12-05T19:50:26.267647-03:00",
+      "collected_at": "2026-12-05T20:05:29.707713-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=2",
       "error": null
     },
@@ -142,7 +142,7 @@
       "active_count": 0,
       "starts_at": null,
       "ends_at": null,
-      "collected_at": "2026-12-05T19:50:59.467955-03:00",
+      "collected_at": "2026-12-05T20:05:35.349718-03:00",
       "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
       "error": null
     },
@@ -164,14 +164,14 @@
         "rss": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil"
       },
       "routes": {
-        "noticias_defesa_civil": {
-          "status": "unavailable",
-          "url": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil",
-          "error": "HTTPError"
-        },
         "portal": {
           "status": "unavailable",
           "url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
+          "error": "HTTPError"
+        },
+        "noticias_defesa_civil": {
+          "status": "unavailable",
+          "url": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil",
           "error": "HTTPError"
         }
       },
@@ -187,14 +187,14 @@
         "can_escalate": false,
         "routes": {
           "noticias_defesa_civil": {
-            "status": "ok",
+            "status": "unavailable",
             "official_url": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil",
-            "cache_url": "https://r.jina.ai/https://www.teresopolis.rj.gov.br/noticias/defesa-civil"
+            "error": "HTTPError"
           },
           "portal": {
-            "status": "ok",
+            "status": "unavailable",
             "official_url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
-            "cache_url": "https://r.jina.ai/https://www.teresopolis.rj.gov.br/secretarias/defesa-civil"
+            "error": "HTTPError"
           },
           "news_index": {
             "status": "ok",
@@ -212,7 +212,7 @@
         "stage_hours": 48,
         "operational_signal_hours": 12
       },
-      "collected_at": "2026-12-05T19:51:01.071629-03:00",
+      "collected_at": "2026-12-05T20:05:37.102200-03:00",
       "url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
       "status": "cache_only",
       "stage": null,
@@ -243,7 +243,7 @@
       "type": "estação automática local"
     },
     "status": "unavailable",
-    "collected_at": "2026-12-05T19:50:27.473976-03:00",
+    "collected_at": "2026-12-05T20:05:30.238199-03:00",
     "url": "https://apitempo.inmet.gov.br/estacao/2026-12-04/2026-12-05/A618",
     "error": "https://apitempo.inmet.gov.br/estacao/2026-12-04/2026-12-05/A618 -> HTTP 204 sem conteúdo | https://apitempo.inmet.gov.br/estacao/dados/2026-12-05 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-05 | https://apitempo.inmet.gov.br/estacao/dados/2026-12-04 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-04"
   },
@@ -251,7 +251,7 @@
     "provider": "Open-Meteo",
     "source_type": "estimativa meteorológica complementar",
     "official": false,
-    "status": "ok",
+    "status": "source_unconfirmed",
     "location": {
       "name": "Hospital Santa Teresa",
       "latitude": -22.42547,
@@ -268,10 +268,10 @@
     "wind_gust_kmh": 22.0,
     "weather_code": 80,
     "condition": "Pancadas de chuva fracas",
-    "collected_at": "2026-12-05T19:50:29.643762-03:00",
+    "collected_at": "2026-12-05T20:05:32.181354-03:00",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.42547&longitude=-42.97975&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Crain%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo",
-    "message": "Referência complementar próxima ao HSJ. Não substitui INMET, CEMADEN ou Defesa Civil para alertas oficiais.",
-    "error": null
+    "message": "Sem condição meteorológica complementar recente confirmada. Isso não significa ausência de risco.",
+    "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-22.42547&longitude=-42.97975&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Crain%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo"
   },
   "weather_map": {
     "status": "ok",
@@ -284,7 +284,7 @@
       "longitude": -42.97975
     },
     "operational_radius_km": 5,
-    "grid_updated_at": "2026-12-05T19:50:29.751480-03:00",
+    "grid_updated_at": "2026-12-05T20:05:32.235272-03:00",
     "grid": [
       {
         "latitude": -22.460457,
@@ -925,26 +925,26 @@
       }
     ],
     "grid_points": 49,
-    "grid_error": null,
+    "grid_error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.39547%2C-22.39547%2C-22.39547%2C-22.39547%2C-22.39547%2C-22.39547%2",
     "radar": {
       "status": "ok",
       "provider": "RainViewer",
       "host": "https://tilecache.rainviewer.com",
-      "path": "/v2/radar/2d96d980ba11",
-      "frame_time": "2026-12-05T19:50:00-03:00",
-      "generated_unix": 1796511021,
+      "path": "/v2/radar/682496daaf53",
+      "frame_time": "2026-12-05T20:00:00-03:00",
+      "generated_unix": 1796511921,
       "tile_color_scheme": 2,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
       "error": null
     },
-    "collected_at": "2026-12-05T19:50:29.751480-03:00",
+    "collected_at": "2026-12-05T20:05:32.235272-03:00",
     "message": "Mapa complementar. Alertas e níveis HSJ permanecem baseados nas fontes oficiais integradas."
   },
   "pluviometers": {
     "provider": "CEMADEN",
-    "status": "ok",
+    "status": "unavailable",
     "source_note": "Chuvas do Mapa Interativo do CEMADEN; horários em UTC convertidos para Brasília. Coordenadas vêm do próprio endpoint quando disponíveis, de cadastro GIS público ou do cadastro hidrometeorológico regional da RH-IV Piabanha (base Dez/2020), exclusivamente para distância ao HSJ.",
-    "collected_at": "2026-12-05T19:50:30.392808-03:00",
+    "collected_at": "2026-12-05T20:05:32.604844-03:00",
     "url": "https://resources.cemaden.gov.br/graficos/interativo/getJson2.php?uf=RJ",
     "total_stations": 22,
     "recent_stations": 11,
@@ -1475,14 +1475,14 @@
         "station_type": 1
       }
     ],
-    "error": null
+    "error": "HTTPSConnectionPool(host='resources.cemaden.gov.br', port=443): Max retries exceeded with url: /graficos/interativo/getJson2.php?uf=RJ (Caused by NewConnectionError(\"HTTPSConnection(host='resources.cemaden.gov.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
   },
   "forecast": {
     "provider": "INMET",
     "status": "ok",
     "municipality_code": "3305802",
     "municipality": "Teresópolis/RJ",
-    "collected_at": "2026-12-05T19:50:57.674271-03:00",
+    "collected_at": "2026-12-05T20:05:33.643925-03:00",
     "url": "https://apiprevmet3.inmet.gov.br/previsao/3305802",
     "days": [
       {
@@ -1598,12 +1598,12 @@
   "roads": {
     "provider": "Ecovias Rio Minas",
     "scope": "BR-116/RJ · Rio–Teresópolis · Serra de Teresópolis",
-    "status": "ok",
-    "source_mode": "direct",
+    "status": "unavailable",
+    "source_mode": "unavailable",
     "endpoint_status": {
-      "conditions": "ok",
-      "traffic": "ok",
-      "works": "ok",
+      "conditions": "unavailable",
+      "traffic": "unavailable",
+      "works": "unavailable",
       "contact": "unavailable"
     },
     "cache_context": {
@@ -1615,62 +1615,22 @@
     "active_alert_count": 0,
     "no_active_alerts": false,
     "teresopolis_weather": {
-      "source": "Referência meteorológica próxima ao HSJ",
+      "source": "INMET A618",
       "is_road_official_weather": false,
-      "condition": "Pancadas de chuva fracas",
-      "temperature_c": 15.8,
-      "wind_speed_kmh": 3.5,
+      "condition": null,
+      "temperature_c": null,
+      "wind_speed_kmh": null,
       "wind_direction": null,
-      "updated_at": "2026-12-05T19:45:00-03:00"
+      "updated_at": null
     },
-    "latest_news": {
-      "title": "Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas Boletim de tráfego - Publicado em 29 de abr de 2026 às 15:00",
-      "summary": "﻿ Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas - EcoRodovias Emergências: 0800 116 0493 Deficientes Auditivos: 0800 116 0465 @ecoviasriominas ecoviasriominas Acessiblidade Aumentar texto Aumenta o tamanho das fontes Diminuir Textos Diminui o tamanho das fontes Contraste Contraste para daltônicos Ouvidoria Pesquise Institucional Demonstrações Financeiras Publicações Código de Conduta Notícias Revistas Condições da Via Serviços Bases de Serviços Operacionais Carta ao usuário Postos de Serviços Tarifas de Pedágio Faixa de Domínio Estatística de acidentes Benefícios Tarifários Monitoramento 24h – CCO…",
-      "published_at": null,
-      "url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego/feriado-do-dia-do-trabalhador-deve-levar-565-mil-veiculos-as-rodovias-da-ecovias-rio-minas-256252",
-      "verification": "direct"
-    },
-    "latest_serra_update": {
-      "title": "Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas Boletim de tráfego - Publicado em 29 de abr de 2026 às 15:00",
-      "summary": "﻿ Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas - EcoRodovias Emergências: 0800 116 0493 Deficientes Auditivos: 0800 116 0465 @ecoviasriominas ecoviasriominas Acessiblidade Aumentar texto Aumenta o tamanho das fontes Diminuir Textos Diminui o tamanho das fontes Contraste Contraste para daltônicos Ouvidoria Pesquise Institucional Demonstrações Financeiras Publicações Código de Conduta Notícias Revistas Condições da Via Serviços Bases de Serviços Operacionais Carta ao usuário Postos de Serviços Tarifas de Pedágio Faixa de Domínio Estatística de acidentes Benefícios Tarifários Monitoramento 24h – CCO…",
-      "published_at": null,
-      "url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego/feriado-do-dia-do-trabalhador-deve-levar-565-mil-veiculos-as-rodovias-da-ecovias-rio-minas-256252",
-      "verification": "direct"
-    },
-    "latest_schedule": {
-      "title": "Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas Boletim de tráfego - Publicado em 29 de abr de 2026 às 15:00",
-      "summary": "﻿ Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas - EcoRodovias Emergências: 0800 116 0493 Deficientes Auditivos: 0800 116 0465 @ecoviasriominas ecoviasriominas Acessiblidade Aumentar texto Aumenta o tamanho das fontes Diminuir Textos Diminui o tamanho das fontes Contraste Contraste para daltônicos Ouvidoria Pesquise Institucional Demonstrações Financeiras Publicações Código de Conduta Notícias Revistas Condições da Via Serviços Bases de Serviços Operacionais Carta ao usuário Postos de Serviços Tarifas de Pedágio Faixa de Domínio Estatística de acidentes Benefícios Tarifários Monitoramento 24h – CCO…",
-      "published_at": null,
-      "url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego/feriado-do-dia-do-trabalhador-deve-levar-565-mil-veiculos-as-rodovias-da-ecovias-rio-minas-256252",
-      "verification": "direct"
-    },
-    "latest_bulletin": {
-      "title": "Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas Boletim de tráfego - Publicado em 29 de abr de 2026 às 15:00",
-      "summary": "﻿ Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas - EcoRodovias Emergências: 0800 116 0493 Deficientes Auditivos: 0800 116 0465 @ecoviasriominas ecoviasriominas Acessiblidade Aumentar texto Aumenta o tamanho das fontes Diminuir Textos Diminui o tamanho das fontes Contraste Contraste para daltônicos Ouvidoria Pesquise Institucional Demonstrações Financeiras Publicações Código de Conduta Notícias Revistas Condições da Via Serviços Bases de Serviços Operacionais Carta ao usuário Postos de Serviços Tarifas de Pedágio Faixa de Domínio Estatística de acidentes Benefícios Tarifários Monitoramento 24h – CCO…",
-      "published_at": null,
-      "url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego/feriado-do-dia-do-trabalhador-deve-levar-565-mil-veiculos-as-rodovias-da-ecovias-rio-minas-256252",
-      "verification": "direct"
-    },
+    "latest_news": null,
+    "latest_serra_update": null,
+    "latest_schedule": null,
+    "latest_bulletin": null,
     "alerts": [],
     "weather": [],
-    "news": [
-      {
-        "title": "Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas Boletim de tráfego - Publicado em 29 de abr de 2026 às 15:00",
-        "summary": "﻿ Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas - EcoRodovias Emergências: 0800 116 0493 Deficientes Auditivos: 0800 116 0465 @ecoviasriominas ecoviasriominas Acessiblidade Aumentar texto Aumenta o tamanho das fontes Diminuir Textos Diminui o tamanho das fontes Contraste Contraste para daltônicos Ouvidoria Pesquise Institucional Demonstrações Financeiras Publicações Código de Conduta Notícias Revistas Condições da Via Serviços Bases de Serviços Operacionais Carta ao usuário Postos de Serviços Tarifas de Pedágio Faixa de Domínio Estatística de acidentes Benefícios Tarifários Monitoramento 24h – CCO…",
-        "published_at": null,
-        "url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego/feriado-do-dia-do-trabalhador-deve-levar-565-mil-veiculos-as-rodovias-da-ecovias-rio-minas-256252",
-        "verification": "direct"
-      }
-    ],
-    "bulletins": [
-      {
-        "title": "Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas Boletim de tráfego - Publicado em 29 de abr de 2026 às 15:00",
-        "summary": "﻿ Feriado do Dia do Trabalhador deve levar 565 mil veículos às rodovias da Ecovias Rio Minas - EcoRodovias Emergências: 0800 116 0493 Deficientes Auditivos: 0800 116 0465 @ecoviasriominas ecoviasriominas Acessiblidade Aumentar texto Aumenta o tamanho das fontes Diminuir Textos Diminui o tamanho das fontes Contraste Contraste para daltônicos Ouvidoria Pesquise Institucional Demonstrações Financeiras Publicações Código de Conduta Notícias Revistas Condições da Via Serviços Bases de Serviços Operacionais Carta ao usuário Postos de Serviços Tarifas de Pedágio Faixa de Domínio Estatística de acidentes Benefícios Tarifários Monitoramento 24h – CCO…",
-        "published_at": null,
-        "url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego/feriado-do-dia-do-trabalhador-deve-levar-565-mil-veiculos-as-rodovias-da-ecovias-rio-minas-256252",
-        "verification": "direct"
-      }
-    ],
+    "news": [],
+    "bulletins": [],
     "emergency_phone": "0800 116 0493",
     "accessibility_phone": "0800 116 0465",
     "whatsapp": "0800 116 0493",
@@ -1678,9 +1638,9 @@
     "map_url": "https://www.ecoviasriominas.com.br/condicoes-da-via",
     "traffic_url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego",
     "works_url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-obras",
-    "collected_at": "2026-12-05T19:51:04.493402-03:00",
+    "collected_at": "2026-12-05T20:05:38.090778-03:00",
     "message": "Canais da Ecovias Rio Minas consultados para a BR-116/RJ Serra. Conteúdo de cache é apenas contextual e não confirma condição de tráfego em tempo real.",
-    "error": "contact: HTTPSConnectionPool(host='www.ecoviasriominas.com.br', port=443): Read timed out. (read timeout=10)"
+    "error": "traffic: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego; works: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/noticias/boletim-de-obras; conditions: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/condicoes-da-via; contact: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/atendimento/0800"
   },
   "utilities": {
     "status": "ok",
@@ -1692,7 +1652,7 @@
       "has_operational_notice": false,
       "phone": "0800 773 1056",
       "whatsapp": "(21) 97211-8064",
-      "collected_at": "2026-12-05T19:51:23.154420-03:00",
+      "collected_at": "2026-12-05T20:05:38.590565-03:00",
       "message": "Canal oficial acessível. Comunicados são exibidos como informação operacional e não provam continuidade ou interrupção no HSJ.",
       "error": null
     },
@@ -1702,11 +1662,11 @@
       "url": "https://www.enel.com.br/pt/Canais.html",
       "phone": "0800 28 00 120",
       "whatsapp": "(21) 99601-9608",
-      "collected_at": "2026-12-05T19:51:23.154420-03:00",
+      "collected_at": "2026-12-05T20:05:38.590565-03:00",
       "message": "Canal oficial acessível. A situação específica da unidade consumidora não é pública neste canal e deve ser confirmada pelos canais da Enel quando necessário.",
       "error": null
     },
-    "collected_at": "2026-12-05T19:51:23.154420-03:00"
+    "collected_at": "2026-12-05T20:05:38.590565-03:00"
   },
   "notifications": {
     "group_operational_email": {
@@ -1755,11 +1715,11 @@
     "inmet_alerts": "active",
     "inmet_forecast": "ok",
     "inmet_weather": "unavailable",
-    "weather_reference": "ok",
+    "weather_reference": "source_unconfirmed",
     "weather_map": "ok",
     "radar": "ok",
-    "pluviometers": "ok",
-    "roads": "ok",
+    "pluviometers": "unavailable",
+    "roads": "unavailable",
     "utilities": "ok"
   }
 }
