@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T00:21:46.707765-03:00",
+  "generated_at": "2026-12-13T00:36:10.217702-03:00",
   "location": {
     "city": "Teresópolis",
     "state": "RJ",
@@ -59,7 +59,7 @@
           "official_at": "2026-12-12T13:22:47-03:00",
           "effective_at": "2026-12-12T13:22:47-03:00",
           "first_seen_at": "2026-12-12T13:51:32.480967-03:00",
-          "last_seen_at": "2026-12-13T00:21:46.707486-03:00",
+          "last_seen_at": "2026-12-13T00:36:10.217414-03:00",
           "historical": false
         },
         "cemaden_geological": {
@@ -69,7 +69,7 @@
           "official_at": "2026-12-06T05:40:05-03:00",
           "effective_at": "2026-12-06T05:40:05-03:00",
           "first_seen_at": "2026-12-06T05:51:33.958634-03:00",
-          "last_seen_at": "2026-12-13T00:21:46.707486-03:00",
+          "last_seen_at": "2026-12-13T00:36:10.217414-03:00",
           "historical": true
         }
       },
@@ -98,13 +98,13 @@
       "risk": "Sem atualização oficial recente",
       "level": null,
       "official_updated_at": "2026-12-06T05:40:05-03:00",
-      "age_hours": 162.7,
+      "age_hours": 162.9,
       "last_known_risk": "Baixo",
       "last_known_level": 2,
       "last_known_updated_at": "2026-12-06T05:40:05-03:00",
       "freshness_limit_hours": 24,
       "message": "Sem atualização oficial relevante nas últimas 24 h. Isso não significa ausência de risco.",
-      "collected_at": "2026-12-13T00:20:25.032820-03:00",
+      "collected_at": "2026-12-13T00:35:19.895685-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=1",
       "error": null
     },
@@ -115,13 +115,13 @@
       "risk": "Moderado",
       "level": 3,
       "official_updated_at": "2026-12-12T13:22:47-03:00",
-      "age_hours": 11.0,
+      "age_hours": 11.2,
       "last_known_risk": "Moderado",
       "last_known_level": 3,
       "last_known_updated_at": "2026-12-12T13:22:47-03:00",
       "freshness_limit_hours": 24,
       "message": "Informação oficial dentro da janela de 24 h.",
-      "collected_at": "2026-12-13T00:20:26.241075-03:00",
+      "collected_at": "2026-12-13T00:35:20.854263-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=2",
       "error": null
     },
@@ -135,7 +135,7 @@
       "active_count": 0,
       "starts_at": null,
       "ends_at": null,
-      "collected_at": "2026-12-13T00:21:12.247159-03:00",
+      "collected_at": "2026-12-13T00:35:35.980797-03:00",
       "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
       "error": null
     },
@@ -179,15 +179,15 @@
         "used": true,
         "can_escalate": false,
         "routes": {
-          "portal": {
-            "status": "ok",
-            "official_url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
-            "cache_url": "https://r.jina.ai/https://www.teresopolis.rj.gov.br/secretarias/defesa-civil"
-          },
           "noticias_defesa_civil": {
             "status": "ok",
             "official_url": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil",
             "cache_url": "https://r.jina.ai/https://www.teresopolis.rj.gov.br/noticias/defesa-civil"
+          },
+          "portal": {
+            "status": "ok",
+            "official_url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
+            "cache_url": "https://r.jina.ai/https://www.teresopolis.rj.gov.br/secretarias/defesa-civil"
           },
           "news_index": {
             "status": "ok",
@@ -205,7 +205,7 @@
         "stage_hours": 48,
         "operational_signal_hours": 12
       },
-      "collected_at": "2026-12-13T00:21:14.009900-03:00",
+      "collected_at": "2026-12-13T00:35:37.698426-03:00",
       "url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
       "status": "cache_only",
       "stage": null,
@@ -236,7 +236,7 @@
       "type": "estação automática local"
     },
     "status": "unavailable",
-    "collected_at": "2026-12-13T00:20:27.403293-03:00",
+    "collected_at": "2026-12-13T00:35:21.788817-03:00",
     "url": "https://apitempo.inmet.gov.br/estacao/2026-12-12/2026-12-13/A618",
     "error": "https://apitempo.inmet.gov.br/estacao/2026-12-12/2026-12-13/A618 -> HTTP 204 sem conteúdo | https://apitempo.inmet.gov.br/estacao/dados/2026-12-13 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-13 | https://apitempo.inmet.gov.br/estacao/dados/2026-12-12 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-12"
   },
@@ -250,18 +250,18 @@
       "latitude": -22.42547,
       "longitude": -42.97975
     },
-    "observed_at": "2026-12-13T00:15:00-03:00",
+    "observed_at": "2026-12-13T00:30:00-03:00",
     "age_hours": 0.1,
-    "temperature_c": 19.6,
-    "apparent_temperature_c": 22.7,
+    "temperature_c": 19.5,
+    "apparent_temperature_c": 22.5,
     "humidity_pct": 100.0,
     "precipitation_mm": 0.0,
     "rain_mm": 0.0,
-    "wind_speed_kmh": 3.6,
-    "wind_gust_kmh": 15.8,
+    "wind_speed_kmh": 4.1,
+    "wind_gust_kmh": 17.3,
     "weather_code": 45,
     "condition": "Nevoeiro",
-    "collected_at": "2026-12-13T00:20:29.704091-03:00",
+    "collected_at": "2026-12-13T00:35:23.919389-03:00",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.42547&longitude=-42.97975&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Crain%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo",
     "message": "Referência complementar próxima ao HSJ. Não substitui INMET, CEMADEN ou Defesa Civil para alertas oficiais.",
     "error": null
@@ -277,19 +277,19 @@
       "longitude": -42.97975
     },
     "operational_radius_km": 5,
-    "grid_updated_at": "2026-12-13T00:20:29.842568-03:00",
+    "grid_updated_at": "2026-12-13T00:35:24.022527-03:00",
     "grid": [
       {
         "latitude": -22.460457,
         "longitude": -43.088074,
         "requested_latitude": -22.51547,
         "requested_longitude": -43.09975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 17.9,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 17.8,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.7,
-        "wind_direction_deg": 11.0,
+        "wind_speed_kmh": 3.8,
+        "wind_direction_deg": 3.0,
         "weather_code": 45
       },
       {
@@ -297,12 +297,12 @@
         "longitude": -43.0394,
         "requested_latitude": -22.51547,
         "requested_longitude": -43.05975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.6,
-        "cloud_cover_pct": 95.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.5,
+        "cloud_cover_pct": 88.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.4,
-        "wind_direction_deg": 25.0,
+        "wind_speed_kmh": 3.7,
+        "wind_direction_deg": 14.0,
         "weather_code": 45
       },
       {
@@ -310,12 +310,12 @@
         "longitude": -43.0394,
         "requested_latitude": -22.51547,
         "requested_longitude": -43.01975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 20.8,
-        "cloud_cover_pct": 95.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 20.7,
+        "cloud_cover_pct": 88.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.4,
-        "wind_direction_deg": 25.0,
+        "wind_speed_kmh": 3.7,
+        "wind_direction_deg": 14.0,
         "weather_code": 45
       },
       {
@@ -323,64 +323,64 @@
         "longitude": -42.946045,
         "requested_latitude": -22.51547,
         "requested_longitude": -42.97975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 23.4,
-        "cloud_cover_pct": 87.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 23.3,
+        "cloud_cover_pct": 71.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 4.2,
-        "wind_direction_deg": 36.0,
-        "weather_code": 3
+        "wind_speed_kmh": 4.4,
+        "wind_direction_deg": 27.0,
+        "weather_code": 2
       },
       {
         "latitude": -22.530756,
         "longitude": -42.946045,
         "requested_latitude": -22.51547,
         "requested_longitude": -42.93975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 22.4,
-        "cloud_cover_pct": 87.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 22.3,
+        "cloud_cover_pct": 71.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 4.2,
-        "wind_direction_deg": 36.0,
-        "weather_code": 3
+        "wind_speed_kmh": 4.4,
+        "wind_direction_deg": 27.0,
+        "weather_code": 2
       },
       {
         "latitude": -22.530756,
         "longitude": -42.85269,
         "requested_latitude": -22.51547,
         "requested_longitude": -42.89975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 23.7,
-        "cloud_cover_pct": 50.0,
+        "cloud_cover_pct": 39.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.2,
-        "wind_direction_deg": 52.0,
-        "weather_code": 2
+        "wind_speed_kmh": 3.3,
+        "wind_direction_deg": 45.0,
+        "weather_code": 1
       },
       {
         "latitude": -22.530756,
         "longitude": -42.85269,
         "requested_latitude": -22.51547,
         "requested_longitude": -42.85975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 22.8,
-        "cloud_cover_pct": 50.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 22.7,
+        "cloud_cover_pct": 39.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.2,
-        "wind_direction_deg": 52.0,
-        "weather_code": 2
+        "wind_speed_kmh": 3.3,
+        "wind_direction_deg": 45.0,
+        "weather_code": 1
       },
       {
         "latitude": -22.460457,
         "longitude": -43.088074,
         "requested_latitude": -22.48547,
         "requested_longitude": -43.09975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 15.2,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 15.1,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.7,
-        "wind_direction_deg": 11.0,
+        "wind_speed_kmh": 3.8,
+        "wind_direction_deg": 3.0,
         "weather_code": 45
       },
       {
@@ -388,12 +388,12 @@
         "longitude": -43.088074,
         "requested_latitude": -22.48547,
         "requested_longitude": -43.05975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 11.9,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 11.8,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.7,
-        "wind_direction_deg": 11.0,
+        "wind_speed_kmh": 3.8,
+        "wind_direction_deg": 3.0,
         "weather_code": 45
       },
       {
@@ -401,12 +401,12 @@
         "longitude": -42.994812,
         "requested_latitude": -22.48547,
         "requested_longitude": -43.01975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.6,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.6,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 4.1,
+        "wind_direction_deg": 347.0,
         "weather_code": 45
       },
       {
@@ -414,38 +414,38 @@
         "longitude": -42.946045,
         "requested_latitude": -22.48547,
         "requested_longitude": -42.97975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 22.0,
-        "cloud_cover_pct": 87.0,
+        "cloud_cover_pct": 71.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 4.2,
-        "wind_direction_deg": 36.0,
-        "weather_code": 3
+        "wind_speed_kmh": 4.4,
+        "wind_direction_deg": 27.0,
+        "weather_code": 2
       },
       {
         "latitude": -22.530756,
         "longitude": -42.946045,
         "requested_latitude": -22.48547,
         "requested_longitude": -42.93975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 21.8,
-        "cloud_cover_pct": 87.0,
+        "cloud_cover_pct": 71.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 4.2,
-        "wind_direction_deg": 36.0,
-        "weather_code": 3
+        "wind_speed_kmh": 4.4,
+        "wind_direction_deg": 27.0,
+        "weather_code": 2
       },
       {
         "latitude": -22.460457,
         "longitude": -42.90155,
         "requested_latitude": -22.48547,
         "requested_longitude": -42.89975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 21.2,
-        "cloud_cover_pct": 90.0,
+        "cloud_cover_pct": 77.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 2.6,
-        "wind_direction_deg": 12.0,
+        "wind_speed_kmh": 3.2,
+        "wind_direction_deg": 357.0,
         "weather_code": 45
       },
       {
@@ -453,25 +453,25 @@
         "longitude": -42.85269,
         "requested_latitude": -22.48547,
         "requested_longitude": -42.85975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 22.8,
-        "cloud_cover_pct": 50.0,
+        "cloud_cover_pct": 39.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.2,
-        "wind_direction_deg": 52.0,
-        "weather_code": 2
+        "wind_speed_kmh": 3.3,
+        "wind_direction_deg": 45.0,
+        "weather_code": 1
       },
       {
         "latitude": -22.460457,
         "longitude": -43.088074,
         "requested_latitude": -22.45547,
         "requested_longitude": -43.09975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 18.8,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 18.7,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.7,
-        "wind_direction_deg": 11.0,
+        "wind_speed_kmh": 3.8,
+        "wind_direction_deg": 3.0,
         "weather_code": 45
       },
       {
@@ -479,12 +479,12 @@
         "longitude": -43.088074,
         "requested_latitude": -22.45547,
         "requested_longitude": -43.05975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 14.3,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 14.2,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.7,
-        "wind_direction_deg": 11.0,
+        "wind_speed_kmh": 3.8,
+        "wind_direction_deg": 3.0,
         "weather_code": 45
       },
       {
@@ -492,12 +492,12 @@
         "longitude": -43.043488,
         "requested_latitude": -22.45547,
         "requested_longitude": -43.01975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 13.3,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 0.4,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 1.0,
+        "wind_direction_deg": 338.0,
         "weather_code": 45
       },
       {
@@ -505,12 +505,12 @@
         "longitude": -42.994812,
         "requested_latitude": -22.45547,
         "requested_longitude": -42.97975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.6,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.5,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.6,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 4.1,
+        "wind_direction_deg": 347.0,
         "weather_code": 45
       },
       {
@@ -518,12 +518,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.45547,
         "requested_longitude": -42.93975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 17.8,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 17.7,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -531,12 +531,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.45547,
         "requested_longitude": -42.89975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 18.5,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -544,12 +544,12 @@
         "longitude": -42.857147,
         "requested_latitude": -22.45547,
         "requested_longitude": -42.85975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.3,
-        "cloud_cover_pct": 88.0,
+        "cloud_cover_pct": 75.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 2.0,
-        "wind_direction_deg": 355.0,
+        "wind_speed_kmh": 2.9,
+        "wind_direction_deg": 349.0,
         "weather_code": 45
       },
       {
@@ -557,12 +557,12 @@
         "longitude": -43.088074,
         "requested_latitude": -22.42547,
         "requested_longitude": -43.09975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 18.8,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 18.7,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.7,
-        "wind_direction_deg": 11.0,
+        "wind_speed_kmh": 3.8,
+        "wind_direction_deg": 3.0,
         "weather_code": 45
       },
       {
@@ -570,12 +570,12 @@
         "longitude": -43.088074,
         "requested_latitude": -22.42547,
         "requested_longitude": -43.05975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 18.9,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.7,
-        "wind_direction_deg": 11.0,
+        "wind_speed_kmh": 3.8,
+        "wind_direction_deg": 3.0,
         "weather_code": 45
       },
       {
@@ -583,12 +583,12 @@
         "longitude": -43.043488,
         "requested_latitude": -22.42547,
         "requested_longitude": -43.01975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 17.4,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 0.4,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 1.0,
+        "wind_direction_deg": 338.0,
         "weather_code": 45
       },
       {
@@ -596,12 +596,12 @@
         "longitude": -42.994812,
         "requested_latitude": -22.42547,
         "requested_longitude": -42.97975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.6,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.5,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.6,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 4.1,
+        "wind_direction_deg": 347.0,
         "weather_code": 45
       },
       {
@@ -609,12 +609,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.42547,
         "requested_longitude": -42.93975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.1,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.0,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -622,12 +622,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.42547,
         "requested_longitude": -42.89975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 19.1,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -635,12 +635,12 @@
         "longitude": -42.857147,
         "requested_latitude": -22.42547,
         "requested_longitude": -42.85975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 18.8,
-        "cloud_cover_pct": 88.0,
+        "cloud_cover_pct": 75.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 2.0,
-        "wind_direction_deg": 355.0,
+        "wind_speed_kmh": 2.9,
+        "wind_direction_deg": 349.0,
         "weather_code": 45
       },
       {
@@ -648,12 +648,12 @@
         "longitude": -43.09204,
         "requested_latitude": -22.39547,
         "requested_longitude": -43.09975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.4,
-        "cloud_cover_pct": 50.0,
+        "cloud_cover_pct": 48.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.7,
-        "wind_direction_deg": 148.0,
+        "wind_speed_kmh": 1.8,
+        "wind_direction_deg": 143.0,
         "weather_code": 45
       },
       {
@@ -661,12 +661,12 @@
         "longitude": -42.994812,
         "requested_latitude": -22.39547,
         "requested_longitude": -43.05975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.8,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.7,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 3.6,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 4.1,
+        "wind_direction_deg": 347.0,
         "weather_code": 45
       },
       {
@@ -674,12 +674,12 @@
         "longitude": -43.043488,
         "requested_latitude": -22.39547,
         "requested_longitude": -43.01975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 17.0,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 0.4,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 1.0,
+        "wind_direction_deg": 338.0,
         "weather_code": 45
       },
       {
@@ -687,12 +687,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.39547,
         "requested_longitude": -42.97975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.1,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.0,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -700,12 +700,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.39547,
         "requested_longitude": -42.93975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.1,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.0,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -713,12 +713,12 @@
         "longitude": -42.857147,
         "requested_latitude": -22.39547,
         "requested_longitude": -42.89975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.0,
-        "cloud_cover_pct": 88.0,
+        "cloud_cover_pct": 75.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 2.0,
-        "wind_direction_deg": 355.0,
+        "wind_speed_kmh": 2.9,
+        "wind_direction_deg": 349.0,
         "weather_code": 45
       },
       {
@@ -726,12 +726,12 @@
         "longitude": -42.857147,
         "requested_latitude": -22.39547,
         "requested_longitude": -42.85975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.0,
-        "cloud_cover_pct": 88.0,
+        "cloud_cover_pct": 75.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 2.0,
-        "wind_direction_deg": 355.0,
+        "wind_speed_kmh": 2.9,
+        "wind_direction_deg": 349.0,
         "weather_code": 45
       },
       {
@@ -739,12 +739,12 @@
         "longitude": -43.09204,
         "requested_latitude": -22.36547,
         "requested_longitude": -43.09975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 19.8,
-        "cloud_cover_pct": 50.0,
+        "cloud_cover_pct": 48.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.7,
-        "wind_direction_deg": 148.0,
+        "wind_speed_kmh": 1.8,
+        "wind_direction_deg": 143.0,
         "weather_code": 45
       },
       {
@@ -752,12 +752,12 @@
         "longitude": -43.09204,
         "requested_latitude": -22.36547,
         "requested_longitude": -43.05975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.5,
-        "cloud_cover_pct": 50.0,
+        "cloud_cover_pct": 48.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.7,
-        "wind_direction_deg": 148.0,
+        "wind_speed_kmh": 1.8,
+        "wind_direction_deg": 143.0,
         "weather_code": 45
       },
       {
@@ -765,12 +765,12 @@
         "longitude": -43.043488,
         "requested_latitude": -22.36547,
         "requested_longitude": -43.01975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 17.3,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 0.4,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 1.0,
+        "wind_direction_deg": 338.0,
         "weather_code": 45
       },
       {
@@ -778,12 +778,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.36547,
         "requested_longitude": -42.97975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 19.8,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -791,12 +791,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.36547,
         "requested_longitude": -42.93975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 19.9,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.8,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -804,12 +804,12 @@
         "longitude": -42.905884,
         "requested_latitude": -22.36547,
         "requested_longitude": -42.89975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 18.8,
-        "cloud_cover_pct": 99.0,
+        "cloud_cover_pct": 98.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.5,
-        "wind_direction_deg": 97.0,
+        "wind_speed_kmh": 2.0,
+        "wind_direction_deg": 63.0,
         "weather_code": 45
       },
       {
@@ -817,12 +817,12 @@
         "longitude": -42.857147,
         "requested_latitude": -22.36547,
         "requested_longitude": -42.85975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.0,
-        "cloud_cover_pct": 88.0,
+        "cloud_cover_pct": 75.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 2.0,
-        "wind_direction_deg": 355.0,
+        "wind_speed_kmh": 2.9,
+        "wind_direction_deg": 349.0,
         "weather_code": 45
       },
       {
@@ -830,12 +830,12 @@
         "longitude": -43.09204,
         "requested_latitude": -22.33547,
         "requested_longitude": -43.09975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 19.8,
-        "cloud_cover_pct": 50.0,
+        "cloud_cover_pct": 48.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.7,
-        "wind_direction_deg": 148.0,
+        "wind_speed_kmh": 1.8,
+        "wind_direction_deg": 143.0,
         "weather_code": 45
       },
       {
@@ -843,12 +843,12 @@
         "longitude": -43.043488,
         "requested_latitude": -22.33547,
         "requested_longitude": -43.05975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 18.6,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 0.4,
-        "wind_direction_deg": 360.0,
+        "wind_speed_kmh": 1.0,
+        "wind_direction_deg": 338.0,
         "weather_code": 45
       },
       {
@@ -856,12 +856,12 @@
         "longitude": -42.998962,
         "requested_latitude": -22.33547,
         "requested_longitude": -43.01975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 17.5,
-        "cloud_cover_pct": 69.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 17.6,
+        "cloud_cover_pct": 80.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.5,
-        "wind_direction_deg": 144.0,
+        "wind_speed_kmh": 1.8,
+        "wind_direction_deg": 135.0,
         "weather_code": 45
       },
       {
@@ -869,12 +869,12 @@
         "longitude": -42.998962,
         "requested_latitude": -22.33547,
         "requested_longitude": -42.97975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 20.0,
-        "cloud_cover_pct": 69.0,
+        "cloud_cover_pct": 80.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.5,
-        "wind_direction_deg": 144.0,
+        "wind_speed_kmh": 1.8,
+        "wind_direction_deg": 135.0,
         "weather_code": 45
       },
       {
@@ -882,12 +882,12 @@
         "longitude": -42.950317,
         "requested_latitude": -22.33547,
         "requested_longitude": -42.93975,
-        "observed_at": "2026-12-13T00:15",
-        "temperature_c": 20.0,
+        "observed_at": "2026-12-13T00:30",
+        "temperature_c": 19.9,
         "cloud_cover_pct": 100.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.9,
-        "wind_direction_deg": 338.0,
+        "wind_speed_kmh": 2.8,
+        "wind_direction_deg": 333.0,
         "weather_code": 45
       },
       {
@@ -895,12 +895,12 @@
         "longitude": -42.905884,
         "requested_latitude": -22.33547,
         "requested_longitude": -42.89975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 18.8,
-        "cloud_cover_pct": 99.0,
+        "cloud_cover_pct": 98.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 1.5,
-        "wind_direction_deg": 97.0,
+        "wind_speed_kmh": 2.0,
+        "wind_direction_deg": 63.0,
         "weather_code": 45
       },
       {
@@ -908,12 +908,12 @@
         "longitude": -42.857147,
         "requested_latitude": -22.33547,
         "requested_longitude": -42.85975,
-        "observed_at": "2026-12-13T00:15",
+        "observed_at": "2026-12-13T00:30",
         "temperature_c": 19.6,
-        "cloud_cover_pct": 88.0,
+        "cloud_cover_pct": 75.0,
         "precipitation_mm": 0.0,
-        "wind_speed_kmh": 2.0,
-        "wind_direction_deg": 355.0,
+        "wind_speed_kmh": 2.9,
+        "wind_direction_deg": 349.0,
         "weather_code": 45
       }
     ],
@@ -923,21 +923,21 @@
       "status": "ok",
       "provider": "RainViewer",
       "host": "https://tilecache.rainviewer.com",
-      "path": "/v2/radar/61d6cc47dd4e",
-      "frame_time": "2026-12-13T00:10:00-03:00",
-      "generated_unix": 1797131725,
+      "path": "/v2/radar/4c8c289a9209",
+      "frame_time": "2026-12-13T00:30:00-03:00",
+      "generated_unix": 1797132633,
       "tile_color_scheme": 2,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
       "error": null
     },
-    "collected_at": "2026-12-13T00:20:29.842568-03:00",
+    "collected_at": "2026-12-13T00:35:24.022527-03:00",
     "message": "Mapa complementar. Alertas e níveis HSJ permanecem baseados nas fontes oficiais integradas."
   },
   "pluviometers": {
     "provider": "CEMADEN",
     "status": "unavailable",
     "source_note": "Chuvas do Mapa Interativo do CEMADEN; horários em UTC convertidos para Brasília. Coordenadas vêm do próprio endpoint quando disponíveis, de cadastro GIS público ou do cadastro hidrometeorológico regional da RH-IV Piabanha (base Dez/2020), exclusivamente para distância ao HSJ.",
-    "collected_at": "2026-12-13T00:20:30.466910-03:00",
+    "collected_at": "2026-12-13T00:35:24.494816-03:00",
     "url": "https://resources.cemaden.gov.br/graficos/interativo/getJson2.php?uf=RJ",
     "total_stations": 22,
     "recent_stations": 13,
@@ -1468,14 +1468,14 @@
         "station_type": 1
       }
     ],
-    "error": "HTTPSConnectionPool(host='resources.cemaden.gov.br', port=443): Max retries exceeded with url: /graficos/interativo/getJson2.php?uf=RJ (Caused by ConnectTimeoutError(<HTTPSConnection(host='resources.cemaden.gov.br', port=443) at 0x7957b6050170>, 'Connection to resources.cemaden.gov.br timed out. (connect timeout=25)'))"
+    "error": "HTTPSConnectionPool(host='resources.cemaden.gov.br', port=443): Max retries exceeded with url: /graficos/interativo/getJson2.php?uf=RJ (Caused by NameResolutionError(\"HTTPSConnection(host='resources.cemaden.gov.br', port=443): Failed to resolve 'resources.cemaden.gov.br' ([Errno -3] Temporary failure in name resolution)\"))"
   },
   "forecast": {
     "provider": "INMET",
     "status": "ok",
     "municipality_code": "3305802",
     "municipality": "Teresópolis/RJ",
-    "collected_at": "2026-12-13T00:21:10.505453-03:00",
+    "collected_at": "2026-12-13T00:35:34.507066-03:00",
     "url": "https://apiprevmet3.inmet.gov.br/previsao/3305802",
     "days": [
       {
@@ -1594,16 +1594,15 @@
     "status": "degraded",
     "source_mode": "mixed",
     "endpoint_status": {
-      "conditions": "ok",
+      "conditions": "unavailable",
       "traffic": "unavailable",
-      "works": "unavailable",
-      "contact": "unavailable"
+      "works": "ok",
+      "contact": "ok"
     },
     "cache_context": {
       "used": true,
       "routes": [
-        "traffic",
-        "works"
+        "traffic"
       ],
       "can_confirm_live_traffic": false
     },
@@ -1614,10 +1613,10 @@
       "source": "Referência meteorológica próxima ao HSJ",
       "is_road_official_weather": false,
       "condition": "Nevoeiro",
-      "temperature_c": 19.6,
-      "wind_speed_kmh": 3.6,
+      "temperature_c": 19.5,
+      "wind_speed_kmh": 4.1,
       "wind_direction": null,
-      "updated_at": "2026-12-13T00:15:00-03:00"
+      "updated_at": "2026-12-13T00:30:00-03:00"
     },
     "latest_news": null,
     "latest_serra_update": null,
@@ -1634,9 +1633,9 @@
     "map_url": "https://www.ecoviasriominas.com.br/condicoes-da-via",
     "traffic_url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego",
     "works_url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-obras",
-    "collected_at": "2026-12-13T00:21:16.930036-03:00",
+    "collected_at": "2026-12-13T00:35:40.343280-03:00",
     "message": "Canais da Ecovias Rio Minas consultados para a BR-116/RJ Serra. Conteúdo de cache é apenas contextual e não confirma condição de tráfego em tempo real.",
-    "error": "traffic: HTTPSConnectionPool(host='www.ecoviasriominas.com.br', port=443): Read timed out. (read timeout=10); works: HTTPSConnectionPool(host='www.ecoviasriominas.com.br', port=443): Read timed out. (read timeout=10); contact: HTTPSConnectionPool(host='www.ecoviasriominas.com.br', port=443): Read timed out. (read timeout=10)"
+    "error": "conditions: HTTPSConnectionPool(host='www.ecoviasriominas.com.br', port=443): Read timed out. (read timeout=10); traffic: HTTPSConnectionPool(host='www.ecoviasriominas.com.br', port=443): Read timed out. (read timeout=10)"
   },
   "utilities": {
     "status": "ok",
@@ -1648,7 +1647,7 @@
       "has_operational_notice": false,
       "phone": "0800 773 1056",
       "whatsapp": "(21) 97211-8064",
-      "collected_at": "2026-12-13T00:21:44.218096-03:00",
+      "collected_at": "2026-12-13T00:36:07.630324-03:00",
       "message": "Canal oficial acessível. Comunicados são exibidos como informação operacional e não provam continuidade ou interrupção no HSJ.",
       "error": null
     },
@@ -1658,11 +1657,11 @@
       "url": "https://www.enel.com.br/pt/Canais.html",
       "phone": "0800 28 00 120",
       "whatsapp": "(21) 99601-9608",
-      "collected_at": "2026-12-13T00:21:44.218096-03:00",
+      "collected_at": "2026-12-13T00:36:07.630324-03:00",
       "message": "Canal oficial acessível. A situação específica da unidade consumidora não é pública neste canal e deve ser confirmada pelos canais da Enel quando necessário.",
       "error": null
     },
-    "collected_at": "2026-12-13T00:21:44.218096-03:00"
+    "collected_at": "2026-12-13T00:36:07.630324-03:00"
   },
   "notifications": {
     "group_operational_email": {
