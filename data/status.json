@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T21:36:18.197371-03:00",
+  "generated_at": "2026-12-13T21:52:36.092351-03:00",
   "location": {
     "city": "Teresópolis",
     "state": "RJ",
@@ -9,7 +9,7 @@
   "overall": {
     "level": 4,
     "label": "Alerta",
-    "reason": "Deslizamento: Moderado, Hidrológico: Moderado. Normalização em confirmação: 2/3 verificações válidas para o próximo nível.",
+    "reason": "Deslizamento: Moderado, Hidrológico: Moderado. Sem confirmação oficial recente em: Meteorológico. Rebaixamento retido por evidência insuficiente: INMET sem confirmação atual.",
     "candidate_level": 3,
     "effective_candidate_level": 3,
     "official_candidate_level": 3,
@@ -48,7 +48,7 @@
       "descent_from_level": 4,
       "descent_window_target": 3,
       "descent_window_started_at": "2026-12-13T17:51:30.134180-03:00",
-      "minimum_stability_elapsed_minutes": 224.8,
+      "minimum_stability_elapsed_minutes": 241.1,
       "minimum_stability_remaining_minutes": 0.0,
       "minimum_stability_window_hours": 3,
       "official_signals": {
@@ -59,7 +59,7 @@
           "official_at": "2026-12-13T17:32:11-03:00",
           "effective_at": "2026-12-13T17:32:11-03:00",
           "first_seen_at": "2026-12-13T17:51:30.134189-03:00",
-          "last_seen_at": "2026-12-13T21:36:18.196974-03:00",
+          "last_seen_at": "2026-12-13T21:52:36.091475-03:00",
           "historical": false
         },
         "cemaden_geological": {
@@ -69,7 +69,7 @@
           "official_at": "2026-12-13T13:23:26-03:00",
           "effective_at": "2026-12-13T13:23:26-03:00",
           "first_seen_at": "2026-12-13T13:36:32.599475-03:00",
-          "last_seen_at": "2026-12-13T21:36:18.196974-03:00",
+          "last_seen_at": "2026-12-13T21:52:36.091475-03:00",
           "historical": false
         }
       },
@@ -80,13 +80,15 @@
       "official_hold_active": false,
       "official_hold_remaining_minutes": 0.0,
       "pending": true,
-      "phase": "confirming",
+      "phase": "blocked",
       "target_level": 3,
-      "blocked_by_source_gap": false,
+      "blocked_by_source_gap": true,
       "blocked_by_official_hold": false,
-      "blocked_reasons": [],
-      "consecutive_confirmations": 2,
-      "last_confirmation_at": "2026-12-13T21:21:37.086311-03:00"
+      "blocked_reasons": [
+        "INMET sem confirmação atual"
+      ],
+      "consecutive_confirmations": 0,
+      "last_confirmation_at": null
     },
     "rule": "Escalada imediata somente por fonte oficial com status ok. Informação antiga não provoca nova subida. O risco Hidrológico é prioritário para o HSJ; quando o CEMADEN Hidrológico ultrapassa sua janela de 24 h sem nova atualização, a estação pluviométrica de referência pode atuar como evidência local de normalização, desde que esteja recente e abaixo de 20 mm no curto prazo e 50 mm/24 h, sem outro pluviômetro recente acima desses gatilhos, sem aviso INMET, sem previsão forte e sem sinal operacional recente da Defesa Civil. O risco Geológico antigo não congela indefinidamente o rebaixamento, mas volta a participar imediatamente quando atualizado. Defesa Civil de Teresópolis pode elevar por estágio ou sinal operacional oficial recente. CEMADEN-RJ + INMET, ambos atuais e em nível >=3, podem elevar +1. Após uma informação oficial relevante, o nível não pode cair por 3 horas. Cada rebaixamento de uma faixa exige 3 horas contínuas de estabilidade e, depois dessa janela, 3 verificações válidas consecutivas separadas por ciclos reais de monitoramento. Novas informações oficiais que agravem ou sustentem o risco reiniciam ou interrompem a normalização conforme aplicável; reler o mesmo aviso não reinicia o relógio. Quando o único sustentador do nível 2 for uma classificação CEMADEN Baixo sem nova publicação por 3 horas, inicia-se o ciclo de 3 confirmações para retorno à Vigilância. Após cada queda de faixa, uma nova janela de 3 horas é iniciada antes de qualquer redução adicional."
   },
@@ -98,13 +100,13 @@
       "risk": "Moderado",
       "level": 3,
       "official_updated_at": "2026-12-13T13:23:26-03:00",
-      "age_hours": 8.2,
+      "age_hours": 8.5,
       "last_known_risk": "Moderado",
       "last_known_level": 3,
       "last_known_updated_at": "2026-12-13T13:23:26-03:00",
       "freshness_limit_hours": 24,
       "message": "Informação oficial dentro da janela de 24 h.",
-      "collected_at": "2026-12-13T21:35:20.954148-03:00",
+      "collected_at": "2026-12-13T21:50:34.144763-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=1",
       "error": null
     },
@@ -115,29 +117,29 @@
       "risk": "Moderado",
       "level": 3,
       "official_updated_at": "2026-12-13T17:32:11-03:00",
-      "age_hours": 4.1,
+      "age_hours": 4.3,
       "last_known_risk": "Moderado",
       "last_known_level": 3,
       "last_known_updated_at": "2026-12-13T17:32:11-03:00",
       "freshness_limit_hours": 24,
       "message": "Informação oficial dentro da janela de 24 h.",
-      "collected_at": "2026-12-13T21:35:22.324883-03:00",
+      "collected_at": "2026-12-13T21:50:34.997273-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=2",
       "error": null
     },
     "inmet_alerts": {
       "name": "Meteorológico",
       "provider": "INMET",
-      "status": "ok",
+      "status": "unavailable",
       "risk": "Sem aviso",
       "level": 1,
       "title": "Nenhum aviso ativo identificado para Teresópolis/RJ",
       "active_count": 0,
       "starts_at": null,
       "ends_at": null,
-      "collected_at": "2026-12-13T21:35:52.942302-03:00",
+      "collected_at": "2026-12-13T21:52:08.514191-03:00",
       "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
-      "error": null
+      "error": "HTTPSConnectionPool(host='apiprevmet3.inmet.gov.br', port=443): Max retries exceeded with url: /avisos/ativos (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiprevmet3.inmet.gov.br', port=443) at 0x77ef86df4ce0>, 'Connection to apiprevmet3.inmet.gov.br timed out. (connect timeout=25)'))"
     },
     "defesa_civil": {
       "name": "Defesa Civil",
@@ -157,14 +159,14 @@
         "rss": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil"
       },
       "routes": {
-        "noticias_defesa_civil": {
-          "status": "unavailable",
-          "url": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil",
-          "error": "HTTPError"
-        },
         "portal": {
           "status": "unavailable",
           "url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
+          "error": "HTTPError"
+        },
+        "noticias_defesa_civil": {
+          "status": "unavailable",
+          "url": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil",
           "error": "HTTPError"
         }
       },
@@ -180,14 +182,14 @@
         "can_escalate": false,
         "routes": {
           "noticias_defesa_civil": {
-            "status": "ok",
+            "status": "unavailable",
             "official_url": "https://www.teresopolis.rj.gov.br/noticias/defesa-civil",
-            "cache_url": "https://r.jina.ai/https://www.teresopolis.rj.gov.br/noticias/defesa-civil"
+            "error": "HTTPError"
           },
           "portal": {
-            "status": "ok",
+            "status": "unavailable",
             "official_url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
-            "cache_url": "https://r.jina.ai/https://www.teresopolis.rj.gov.br/secretarias/defesa-civil"
+            "error": "HTTPError"
           },
           "news_index": {
             "status": "ok",
@@ -205,7 +207,7 @@
         "stage_hours": 48,
         "operational_signal_hours": 12
       },
-      "collected_at": "2026-12-13T21:35:54.533085-03:00",
+      "collected_at": "2026-12-13T21:52:33.535338-03:00",
       "url": "https://www.teresopolis.rj.gov.br/secretarias/defesa-civil",
       "status": "cache_only",
       "stage": null,
@@ -236,15 +238,15 @@
       "type": "estação automática local"
     },
     "status": "unavailable",
-    "collected_at": "2026-12-13T21:35:23.181764-03:00",
+    "collected_at": "2026-12-13T21:50:35.529852-03:00",
     "url": "https://apitempo.inmet.gov.br/estacao/2026-12-12/2026-12-13/A618",
-    "error": "https://apitempo.inmet.gov.br/estacao/2026-12-12/2026-12-13/A618 -> HTTP 204 sem conteúdo | https://apitempo.inmet.gov.br/estacao/dados/2026-12-13 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-13 | https://apitempo.inmet.gov.br/estacao/dados/2026-12-12 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-12"
+    "error": "https://apitempo.inmet.gov.br/estacao/2026-12-12/2026-12-13/A618 -> HTTPSConnectionPool(host='apitempo.inmet.gov.br', port=443): Max retries exceeded with url: /estacao/2026-12-12/2026-12-13/A618 (Caused by ConnectTimeoutError(<HTTPSConnection(host | https://apitempo.inmet.gov.br/estacao/dados/2026-12-13 -> HTTPSConnectionPool(host='apitempo.inmet.gov.br', port=443): Max retries exceeded with url: /estacao/dados/2026-12-13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apitempo | https://apitempo.inmet.gov.br/estacao/dados/2026-12-12 -> HTTPSConnectionPool(host='apitempo.inmet.gov.br', port=443): Max retries exceeded with url: /estacao/dados/2026-12-12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apitempo"
   },
   "weather_reference": {
     "provider": "Open-Meteo",
     "source_type": "estimativa meteorológica complementar",
     "official": false,
-    "status": "ok",
+    "status": "source_unconfirmed",
     "location": {
       "name": "Hospital Santa Teresa",
       "latitude": -22.42547,
@@ -261,10 +263,10 @@
     "wind_gust_kmh": 11.2,
     "weather_code": 45,
     "condition": "Nevoeiro",
-    "collected_at": "2026-12-13T21:35:25.260165-03:00",
+    "collected_at": "2026-12-13T21:50:50.743760-03:00",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.42547&longitude=-42.97975&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Crain%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo",
-    "message": "Referência complementar próxima ao HSJ. Não substitui INMET, CEMADEN ou Defesa Civil para alertas oficiais.",
-    "error": null
+    "message": "Sem condição meteorológica complementar recente confirmada. Isso não significa ausência de risco.",
+    "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-22.42547&longitude=-42.97975&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Crain%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo"
   },
   "weather_map": {
     "status": "ok",
@@ -277,7 +279,7 @@
       "longitude": -42.97975
     },
     "operational_radius_km": 5,
-    "grid_updated_at": "2026-12-13T21:35:25.328249-03:00",
+    "grid_updated_at": "2026-12-13T21:50:50.810699-03:00",
     "grid": [
       {
         "latitude": -22.460457,
@@ -918,26 +920,26 @@
       }
     ],
     "grid_points": 49,
-    "grid_error": null,
+    "grid_error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.51547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.48547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.45547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.42547%2C-22.39547%2C-22.39547%2C-22.39547%2C-22.39547%2C-22.39547%2C-22.39547%2",
     "radar": {
       "status": "ok",
       "provider": "RainViewer",
       "host": "https://tilecache.rainviewer.com",
-      "path": "/v2/radar/8b459fdc1927",
-      "frame_time": "2026-12-13T21:30:00-03:00",
-      "generated_unix": 1797208228,
+      "path": "/v2/radar/3fd991c1c9f4",
+      "frame_time": "2026-12-13T21:50:00-03:00",
+      "generated_unix": 1797209429,
       "tile_color_scheme": 2,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
       "error": null
     },
-    "collected_at": "2026-12-13T21:35:25.328249-03:00",
+    "collected_at": "2026-12-13T21:50:50.810699-03:00",
     "message": "Mapa complementar. Alertas e níveis HSJ permanecem baseados nas fontes oficiais integradas."
   },
   "pluviometers": {
     "provider": "CEMADEN",
     "status": "ok",
     "source_note": "Chuvas do Mapa Interativo do CEMADEN; horários em UTC convertidos para Brasília. Coordenadas vêm do próprio endpoint quando disponíveis, de cadastro GIS público ou do cadastro hidrometeorológico regional da RH-IV Piabanha (base Dez/2020), exclusivamente para distância ao HSJ.",
-    "collected_at": "2026-12-13T21:35:25.760999-03:00",
+    "collected_at": "2026-12-13T21:50:51.211533-03:00",
     "url": "https://resources.cemaden.gov.br/graficos/interativo/getJson2.php?uf=RJ",
     "total_stations": 22,
     "recent_stations": 12,
@@ -947,16 +949,16 @@
     "coordinate_source": "CEMADEN + registros geográficos públicos para geolocalização",
     "static_coordinate_source": "https://www.comitepiabanha.org.br/piabanha/monitoramento/monitoramento-hidrometeorologico-rb-2020.pdf",
     "coordinate_registry_status": "unavailable",
-    "coordinate_registry_url": "https://gis.vitoria.es.gov.br/arcgis/rest/services/Opendata/DadosAbertos/MapServer/18/query?where=cidade+LIKE+%27Teres%25%27&outFields=idestacao%2Cnomeestacao%2Clatitude%2Clongitude&returnGeometry=false&f=json",
+    "coordinate_registry_url": "https://observatorio.infraestrutura.mg.gov.br/server/rest/services/00_PUBLICACOES/cemaden_estacoes_pluviometricas/FeatureServer/1/query",
     "coordinate_registry_provider": null,
     "coordinate_registry_query": null,
-    "coordinate_registry_error": "https://observatorio.infraestrutura.mg.gov.br/server/rest/services/00_PUBLICACOES/cemaden_estacoes_pluviometricas/FeatureServer/1/query: HTTPSConnectionPool(host='observatorio.infraestrutura.mg.gov.br', port=443): Read timed out. (read timeout=10); https://observatorio.infraestrutura.mg.gov.br/server/rest/services/00_PUBLICACOES/cemaden_estacoes_pluviometricas/FeatureServer/1/query: HTTPSConnectionPool(host='observatorio.infraestrutura.mg.gov.br', port=443): Read timed out. (read timeout=10)",
+    "coordinate_registry_error": "https://observatorio.infraestrutura.mg.gov.br/server/rest/services/00_PUBLICACOES/cemaden_estacoes_pluviometricas/FeatureServer/1/query: HTTPSConnectionPool(host='observatorio.infraestrutura.mg.gov.br', port=443): Read timed out. (read timeout=10); https://observatorio.infraestrutura.mg.gov.br/server/rest/services/00_PUBLICACOES/cemaden_estacoes_pluviometricas/FeatureServer/1/query: HTTPSConnectionPool(host='observatorio.infraestrutura.mg.gov.br', port=443): Read timed out. (read timeout=10); ht",
     "highest_1h": {
-      "value": 1.19,
+      "value": 1.39,
       "station": "Bonsucesso"
     },
     "highest_24h": {
-      "value": 22.66,
+      "value": 22.46,
       "station": "Serra do Capim"
     },
     "nearest_to_hsj": {
@@ -969,7 +971,7 @@
       "distance_to_hsj_km": 1.86,
       "raw_timestamp": "14/12/26 00:00",
       "observed_at": "2026-12-13T21:00:00-03:00",
-      "age_hours": 0.6,
+      "age_hours": 0.8,
       "last_mm": 0.0,
       "acc1h_mm": null,
       "acc3h_mm": null,
@@ -993,7 +995,7 @@
         "distance_to_hsj_km": 0.83,
         "raw_timestamp": "04/08/24 16:10",
         "observed_at": "2024-08-04T13:10:00-03:00",
-        "age_hours": 20672.4,
+        "age_hours": 20672.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1015,7 +1017,7 @@
         "distance_to_hsj_km": 1.7,
         "raw_timestamp": "02/12/26 09:00",
         "observed_at": "2026-12-02T06:00:00-03:00",
-        "age_hours": 279.6,
+        "age_hours": 279.8,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1037,7 +1039,7 @@
         "distance_to_hsj_km": 1.86,
         "raw_timestamp": "14/12/26 00:00",
         "observed_at": "2026-12-13T21:00:00-03:00",
-        "age_hours": 0.6,
+        "age_hours": 0.8,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1059,7 +1061,7 @@
         "distance_to_hsj_km": 3.95,
         "raw_timestamp": "07/07/26 20:00",
         "observed_at": "2026-07-07T17:00:00-03:00",
-        "age_hours": 3820.6,
+        "age_hours": 3820.8,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1081,7 +1083,7 @@
         "distance_to_hsj_km": 4.37,
         "raw_timestamp": "14/12/26 00:10",
         "observed_at": "2026-12-13T21:10:00-03:00",
-        "age_hours": 0.4,
+        "age_hours": 0.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1103,7 +1105,7 @@
         "distance_to_hsj_km": 9.72,
         "raw_timestamp": "01/09/25 03:50",
         "observed_at": "2025-09-01T00:50:00-03:00",
-        "age_hours": 11252.8,
+        "age_hours": 11253.0,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1123,15 +1125,15 @@
         "longitude": -42.8719,
         "coordinate_method": "regional_hydrometeorological_register",
         "distance_to_hsj_km": 12.48,
-        "raw_timestamp": "13/12/26 23:50",
-        "observed_at": "2026-12-13T20:50:00-03:00",
-        "age_hours": 0.8,
+        "raw_timestamp": "14/12/26 00:50",
+        "observed_at": "2026-12-13T21:50:00-03:00",
+        "age_hours": 0.0,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
         "acc6h_mm": null,
         "acc12h_mm": 0.2,
-        "acc24h_mm": 1.2,
+        "acc24h_mm": 1.0,
         "acc48h_mm": 8.18,
         "acc72h_mm": 16.89,
         "acc96h_mm": 21.05,
@@ -1147,7 +1149,7 @@
         "distance_to_hsj_km": 16.28,
         "raw_timestamp": "31/07/14 23:50",
         "observed_at": "2014-07-31T20:50:00-03:00",
-        "age_hours": 108432.8,
+        "age_hours": 108433.0,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1169,7 +1171,7 @@
         "distance_to_hsj_km": 17.09,
         "raw_timestamp": "15/09/25 16:00",
         "observed_at": "2025-09-15T13:00:00-03:00",
-        "age_hours": 10904.6,
+        "age_hours": 10904.8,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1189,18 +1191,18 @@
         "longitude": -42.7961,
         "coordinate_method": "regional_hydrometeorological_register",
         "distance_to_hsj_km": 25.23,
-        "raw_timestamp": "14/12/26 00:30",
-        "observed_at": "2026-12-13T21:30:00-03:00",
-        "age_hours": 0.1,
-        "last_mm": 0.0,
-        "acc1h_mm": 1.19,
-        "acc3h_mm": 4.75,
-        "acc6h_mm": 10.08,
-        "acc12h_mm": 18.73,
-        "acc24h_mm": 19.33,
-        "acc48h_mm": 31.39,
-        "acc72h_mm": 35.54,
-        "acc96h_mm": 39.51,
+        "raw_timestamp": "14/12/26 00:40",
+        "observed_at": "2026-12-13T21:40:00-03:00",
+        "age_hours": 0.2,
+        "last_mm": 0.2,
+        "acc1h_mm": 1.39,
+        "acc3h_mm": 4.95,
+        "acc6h_mm": 10.09,
+        "acc12h_mm": 19.13,
+        "acc24h_mm": 19.73,
+        "acc48h_mm": 31.4,
+        "acc72h_mm": 35.74,
+        "acc96h_mm": 39.91,
         "station_type": 1
       },
       {
@@ -1213,13 +1215,13 @@
         "distance_to_hsj_km": 30.14,
         "raw_timestamp": "14/12/26 00:20",
         "observed_at": "2026-12-13T21:20:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.5,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
-        "acc6h_mm": 0.99,
+        "acc6h_mm": 0.79,
         "acc12h_mm": 22.26,
-        "acc24h_mm": 22.66,
+        "acc24h_mm": 22.46,
         "acc48h_mm": 24.45,
         "acc72h_mm": 39.26,
         "acc96h_mm": 44.98,
@@ -1235,7 +1237,7 @@
         "distance_to_hsj_km": 30.49,
         "raw_timestamp": "21/06/26 05:20",
         "observed_at": "2026-06-21T02:20:00-03:00",
-        "age_hours": 4219.3,
+        "age_hours": 4219.5,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1255,18 +1257,18 @@
         "longitude": -42.7231,
         "coordinate_method": "regional_hydrometeorological_register",
         "distance_to_hsj_km": 30.85,
-        "raw_timestamp": "14/12/26 00:20",
-        "observed_at": "2026-12-13T21:20:00-03:00",
-        "age_hours": 0.3,
+        "raw_timestamp": "14/12/26 00:40",
+        "observed_at": "2026-12-13T21:40:00-03:00",
+        "age_hours": 0.2,
         "last_mm": 0.2,
         "acc1h_mm": 0.8,
         "acc3h_mm": 2.4,
-        "acc6h_mm": 5.58,
-        "acc12h_mm": 16.0,
-        "acc24h_mm": 16.2,
-        "acc48h_mm": 23.8,
-        "acc72h_mm": 25.8,
-        "acc96h_mm": 27.8,
+        "acc6h_mm": 5.39,
+        "acc12h_mm": 16.2,
+        "acc24h_mm": 16.4,
+        "acc48h_mm": 24.0,
+        "acc72h_mm": 26.0,
+        "acc96h_mm": 28.0,
         "station_type": 1
       },
       {
@@ -1279,11 +1281,11 @@
         "distance_to_hsj_km": 30.9,
         "raw_timestamp": "14/12/26 00:20",
         "observed_at": "2026-12-13T21:20:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.5,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
-        "acc6h_mm": 0.62,
+        "acc6h_mm": 0.42,
         "acc12h_mm": 15.65,
         "acc24h_mm": 16.05,
         "acc48h_mm": 22.77,
@@ -1301,7 +1303,7 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "21/05/25 03:10",
         "observed_at": "2025-05-21T00:10:00-03:00",
-        "age_hours": 13725.4,
+        "age_hours": 13725.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1323,13 +1325,13 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "14/12/26 00:10",
         "observed_at": "2026-12-13T21:10:00-03:00",
-        "age_hours": 0.4,
+        "age_hours": 0.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": 0.2,
-        "acc6h_mm": 0.6,
+        "acc6h_mm": 0.4,
         "acc12h_mm": 2.0,
-        "acc24h_mm": 3.0,
+        "acc24h_mm": 2.8,
         "acc48h_mm": 33.0,
         "acc72h_mm": 38.6,
         "acc96h_mm": 46.2,
@@ -1345,7 +1347,7 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "10/08/26 13:10",
         "observed_at": "2026-08-10T10:10:00-03:00",
-        "age_hours": 3011.4,
+        "age_hours": 3011.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1367,7 +1369,7 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "14/12/26 00:10",
         "observed_at": "2026-12-13T21:10:00-03:00",
-        "age_hours": 0.4,
+        "age_hours": 0.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1389,7 +1391,7 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "14/12/26 00:10",
         "observed_at": "2026-12-13T21:10:00-03:00",
-        "age_hours": 0.4,
+        "age_hours": 0.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1411,7 +1413,7 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "14/12/26 00:10",
         "observed_at": "2026-12-13T21:10:00-03:00",
-        "age_hours": 0.4,
+        "age_hours": 0.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1419,7 +1421,7 @@
         "acc12h_mm": 3.0,
         "acc24h_mm": 3.6,
         "acc48h_mm": 25.4,
-        "acc72h_mm": 35.0,
+        "acc72h_mm": 34.8,
         "acc96h_mm": 41.8,
         "station_type": 10
       },
@@ -1433,14 +1435,14 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "14/12/26 01:10",
         "observed_at": "2026-12-13T22:10:00-03:00",
-        "age_hours": -0.6,
+        "age_hours": -0.3,
         "last_mm": 0.0,
         "acc1h_mm": 0.4,
-        "acc3h_mm": 1.0,
-        "acc6h_mm": 2.4,
+        "acc3h_mm": 0.8,
+        "acc6h_mm": 2.2,
         "acc12h_mm": 4.18,
-        "acc24h_mm": 8.57,
-        "acc48h_mm": 32.46,
+        "acc24h_mm": 8.37,
+        "acc48h_mm": 32.06,
         "acc72h_mm": 48.51,
         "acc96h_mm": 54.1,
         "station_type": 1
@@ -1455,7 +1457,7 @@
         "distance_to_hsj_km": null,
         "raw_timestamp": "14/12/26 00:20",
         "observed_at": "2026-12-13T21:20:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.5,
         "last_mm": 0.2,
         "acc1h_mm": 0.2,
         "acc3h_mm": 0.4,
@@ -1472,10 +1474,10 @@
   },
   "forecast": {
     "provider": "INMET",
-    "status": "ok",
+    "status": "unavailable",
     "municipality_code": "3305802",
     "municipality": "Teresópolis/RJ",
-    "collected_at": "2026-12-13T21:35:51.298871-03:00",
+    "collected_at": "2026-12-13T21:51:43.479730-03:00",
     "url": "https://apiprevmet3.inmet.gov.br/previsao/3305802",
     "days": [
       {
@@ -1586,17 +1588,17 @@
         ]
       }
     ],
-    "error": null
+    "error": "HTTPSConnectionPool(host='apiprevmet3.inmet.gov.br', port=443): Max retries exceeded with url: /previsao/3305802 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiprevmet3.inmet.gov.br', port=443) at 0x77ef86df4320>, 'Connection to apiprevmet3.inmet.gov.br timed out. (connect timeout=25)'))"
   },
   "roads": {
     "provider": "Ecovias Rio Minas",
     "scope": "BR-116/RJ · Rio–Teresópolis · Serra de Teresópolis",
-    "status": "ok",
-    "source_mode": "direct",
+    "status": "unavailable",
+    "source_mode": "unavailable",
     "endpoint_status": {
-      "conditions": "ok",
-      "traffic": "ok",
-      "works": "ok",
+      "conditions": "unavailable",
+      "traffic": "unavailable",
+      "works": "unavailable",
       "contact": "unavailable"
     },
     "cache_context": {
@@ -1608,13 +1610,13 @@
     "active_alert_count": 0,
     "no_active_alerts": false,
     "teresopolis_weather": {
-      "source": "Referência meteorológica próxima ao HSJ",
+      "source": "INMET A618",
       "is_road_official_weather": false,
-      "condition": "Nevoeiro",
-      "temperature_c": 20.3,
-      "wind_speed_kmh": 1.0,
+      "condition": null,
+      "temperature_c": null,
+      "wind_speed_kmh": null,
       "wind_direction": null,
-      "updated_at": "2026-12-13T21:30:00-03:00"
+      "updated_at": null
     },
     "latest_news": null,
     "latest_serra_update": null,
@@ -1631,9 +1633,9 @@
     "map_url": "https://www.ecoviasriominas.com.br/condicoes-da-via",
     "traffic_url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego",
     "works_url": "https://www.ecoviasriominas.com.br/noticias/boletim-de-obras",
-    "collected_at": "2026-12-13T21:35:57.031039-03:00",
+    "collected_at": "2026-12-13T21:52:34.459802-03:00",
     "message": "Canais da Ecovias Rio Minas consultados para a BR-116/RJ Serra. Conteúdo de cache é apenas contextual e não confirma condição de tráfego em tempo real.",
-    "error": "contact: HTTPSConnectionPool(host='www.ecoviasriominas.com.br', port=443): Read timed out. (read timeout=10)"
+    "error": "traffic: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/noticias/boletim-de-trafego; works: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/noticias/boletim-de-obras; contact: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/atendimento/0800; conditions: 403 Client Error: Forbidden for url: https://www.ecoviasriominas.com.br/condicoes-da-via"
   },
   "utilities": {
     "status": "ok",
@@ -1645,7 +1647,7 @@
       "has_operational_notice": false,
       "phone": "0800 773 1056",
       "whatsapp": "(21) 97211-8064",
-      "collected_at": "2026-12-13T21:36:15.849989-03:00",
+      "collected_at": "2026-12-13T21:52:34.939498-03:00",
       "message": "Canal oficial acessível. Comunicados são exibidos como informação operacional e não provam continuidade ou interrupção no HSJ.",
       "error": null
     },
@@ -1655,11 +1657,11 @@
       "url": "https://www.enel.com.br/pt/Canais.html",
       "phone": "0800 28 00 120",
       "whatsapp": "(21) 99601-9608",
-      "collected_at": "2026-12-13T21:36:15.849989-03:00",
+      "collected_at": "2026-12-13T21:52:34.939498-03:00",
       "message": "Canal oficial acessível. A situação específica da unidade consumidora não é pública neste canal e deve ser confirmada pelos canais da Enel quando necessário.",
       "error": null
     },
-    "collected_at": "2026-12-13T21:36:15.849989-03:00"
+    "collected_at": "2026-12-13T21:52:34.939498-03:00"
   },
   "notifications": {
     "group_operational_email": {
@@ -1706,13 +1708,13 @@
     "cemaden_rj": "active",
     "defesa_civil_teresopolis": "cache_only",
     "inmet_alerts": "active",
-    "inmet_forecast": "ok",
+    "inmet_forecast": "unavailable",
     "inmet_weather": "unavailable",
-    "weather_reference": "ok",
+    "weather_reference": "source_unconfirmed",
     "weather_map": "ok",
     "radar": "ok",
     "pluviometers": "ok",
-    "roads": "ok",
+    "roads": "unavailable",
     "utilities": "ok"
   }
 }
